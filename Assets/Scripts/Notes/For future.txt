@@ -1,0 +1,8 @@
+- option to change dash behavior when you hit a wall
+- can currently dash on slideable (make another option)
+- pre-wall jump buffer
+- improve turn logic (do some testing)
+- horizontal rays on BOTH sides currently causes tunneling.
+- safety boxcasts (optional)
+- give option to move BACK during slide (currently this causes a sudden stop in vertical velocity. It can be fixed with 2 sided raycast implementation (after working around VelocityReset)...but couldn't solve tunnelling issue
+- +45 degree slope to -45 degree slope SHOULD be a flyoff due to angledelta of 90...but SOMETIMES it sticks.
